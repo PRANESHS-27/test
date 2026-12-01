@@ -1,0 +1,66 @@
+export const profile = {
+  handle: 'Pranesh S',
+  name: 'Pranesh S',
+  degree: 'B.E. Computer Science and Engineering',
+  college: 'Bannari Amman Institute of Technology',
+  duration: '2024 – 2028 (Expected)',
+  cgpa: '7.6 / 10',
+  location: 'Coimbatore, Tamil Nadu, India',
+  roleHeadline: 'Networking, Network Security & Cybersecurity Engineering Student',
+  intro:
+    'Computer Science and Engineering undergraduate at Bannari Amman Institute of Technology. Building practical networking and cybersecurity skills in an isolated VirtualBox and Kali Linux home lab alongside backend security and diagnostic systems.',
+  interests: [
+    'Network Engineering',
+    'Network Security',
+    'Cybersecurity',
+    'SOC Fundamentals',
+  ],
+  email: 'praneshs.cs24@bitsathy.ac.in',
+  githubHandle: 'PRANESHS-27',
+  githubUrl: 'https://github.com/PRANESHS-27',
+  portfolioRepoUrl: 'https://github.com/PRANESHS-27/networking-cybersecurity-portfolio',
+  linkedinUrl: 'https://linkedin.com/in/pranesh-s-33135232a/',
+  coursework: [
+    'Computer Networks',
+    'Operating Systems',
+    'Database Management Systems (DBMS)',
+    'Data Structures & Algorithms',
+    'Object-Oriented Programming',
+    'Machine Learning',
+  ],
+  networkingSkills: [
+    {
+      name: 'OSI 7-Layer & TCP/IP Models',
+      detail: 'Encapsulation, Layer 2 frames, Layer 3 IP routing, and TCP vs. UDP transport behavior.',
+    },
+    {
+      name: 'IPv4 Addressing & Subnetting',
+      detail: 'CIDR subnet calculation, host ranges, default gateway routing (ip route), and NAT inspection.',
+    },
+    {
+      name: 'DNS, DHCP & ARP Flows',
+      detail: 'Observing UDP DHCP 68->67 exchanges (ss -tunap) and gateway MAC resolution (ip neigh).',
+    },
+    {
+      name: 'ICMP & Socket Diagnostics',
+      detail: 'Comparing VirtualBox NAT gateway reachability vs. external targets with ping and ss -tuln.',
+    },
+  ],
+  securityFocus: [
+    'NVD & CISA KEV Threat Feed Correlation',
+    'SBOM SHA-256 Hashing & Institutional Risk Scoring (IRS)',
+    'Dependency-Aware Evidence Invalidation (DAG)',
+    'Minimal Attack-Surface & Listening Port Audits',
+    'Authorized Local Multi-VM Firewall & Nmap Roadmap',
+    'Role-Based Access Control (RBAC) & Multi-Tenant Isolation',
+  ],
+  programmingStack: [
+    'Python (FastAPI, Flask, pytest)',
+    'Java (OOP)',
+    'C',
+    'SQL (PostgreSQL / SQLite)',
+    'JavaScript (ES6+)',
+    'React + Vite + Three.js',
+    'Docker & GitHub Actions',
+  ],
+};
